@@ -1,0 +1,19 @@
+{
+  "name": "token-blame",
+  "version": "1.0.0",
+  "description": "CLI to scan local coding-agent session logs and print a Top-N Offenders Report of context-window token burners.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "token-blame": "./bin/cli.js"
+  },
+  "scripts": {
+    "demo": "node bin/cli.js --demo"
+  },
+  "dependencies": {
+    "commander": "^12.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
